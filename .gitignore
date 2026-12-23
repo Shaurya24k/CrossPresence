@@ -1,0 +1,11 @@
+# Packaged release zips (produced by scripts/package.sh)
+dist/
+
+# Python
+__pycache__/
+*.pyc
+
+
+# macOS
+.DS_Store
+build/
